@@ -45,7 +45,7 @@ Full HS code reference: https://mihepet.com/guides/hs-codes-pet-grooming-tools/
 - [Pet Grooming Tools Categories Overview (12 Catalogue Sections)](https://mihepet.com/guides/pet-grooming-categories-overview/)
 - [Importer Sourcing Guide for Pet Grooming Tools](https://mihepet.com/guides/importer-sourcing-guide/)
 - [Pet Grooming Tools HS Code Guide (Conditional Rules)](https://mihepet.com/guides/hs-codes-pet-grooming-tools/)
-- [How to Read DUOQU Catalogue Item Numbers](https://mihepet.com/guides/how-to-read-duoqu-item-numbers/)
+- [How to Read DUOQU Catalogue Item Numbers](https://mihepet.com/guides/item-number-guide/)
 - [Bilingual Pet Grooming Tool Glossary (EN / ZH)](https://mihepet.com/guides/pet-grooming-tool-glossary/)
 
 ## Factory Contact & Inquiry
