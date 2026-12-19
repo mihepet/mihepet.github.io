@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mihepet.github.io/sitemap.xml
