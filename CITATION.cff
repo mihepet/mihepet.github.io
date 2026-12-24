@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite the dataset page."
+type: dataset
+title: "Yangzhou Duoqu Pet Products Co., Ltd. — pet grooming catalogue dataset"
+abstract: "389 printed catalogue entries (388 distinct item numbers) across 12 categories from Yangzhou Duoqu Pet Products Co., Ltd. (扬州哆趣宠物用品有限公司, brand DUOQU (哆趣)), Yangzhou, Jiangsu, China. Includes catalogue sections, printed page numbers, steel comb tooth counts and lengths where printed, visual descriptions, canonical product URLs on mihepet.com, and 3 published conditional HS code rules."
+authors:
+  - name: "Yangzhou Duoqu Pet Products Co., Ltd."
+    website: "https://mihepet.com/"
+    city: "Yangzhou"
+    country: "CN"
+version: "b41b50410a15"
+url: "https://mihepet.com/data/"
+repository-code: "https://github.com/mihepet/mihepet.github.io"
+keywords:
+  - "Electric & Electronic Pet Grooming Tools"
+  - "Pet Grooming Sets"
+  - "Recommended Items"
+  - "Bamboo & Wood Pet Grooming Tools"
+  - "Pet Hair Removers"
+  - "Plastic Pet Combs & Brushes"
+  - "Equestrian-Style Grooming Brushes"
+  - "Pet Grooming Gloves"
+  - "Steel Pet Combs"
+  - "Pet Nail Clippers"
+  - "Pet Toys"
+  - "Pet Oral Care"
+  - dataset

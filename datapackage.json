@@ -1,0 +1,108 @@
+{
+ "name": "duoqu-pet-grooming-catalogue",
+ "title": "Yangzhou Duoqu Pet Products Co., Ltd. — pet grooming catalogue dataset",
+ "description": "389 printed catalogue entries (388 distinct item numbers) across 12 categories from Yangzhou Duoqu Pet Products Co., Ltd. (扬州哆趣宠物用品有限公司, brand DUOQU (哆趣)), Yangzhou, Jiangsu, China. Includes catalogue sections, printed page numbers, steel comb tooth counts and lengths where printed, visual descriptions, canonical product URLs on mihepet.com, and 3 published conditional HS code rules. Licence: not declared by the publisher (未声明许可). For reuse beyond reference and citation, contact Yangzhou Duoqu Pet Products Co., Ltd.",
+ "homepage": "https://mihepet.com/data/",
+ "version": "b41b50410a15",
+ "contributors": [
+  {
+   "title": "Yangzhou Duoqu Pet Products Co., Ltd.",
+   "path": "https://mihepet.com/",
+   "role": "publisher"
+  }
+ ],
+ "resources": [
+  {
+   "name": "catalogue",
+   "path": "duoqu-pet-grooming-catalogue.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "item_no",
+      "type": "string",
+      "description": "Printed catalogue item number (389 entries across 388 distinct item numbers; D80901 appears under multiple printed images)"
+     },
+     {
+      "name": "category_slug",
+      "type": "string",
+      "description": "URL slug of the product category on mihepet.com"
+     },
+     {
+      "name": "category_en",
+      "type": "string",
+      "description": "Product category name in English"
+     },
+     {
+      "name": "category_zh",
+      "type": "string",
+      "description": "Product category name in Chinese"
+     },
+     {
+      "name": "catalogue_section_en",
+      "type": "string",
+      "description": "Original section heading printed in the catalogue (English)"
+     },
+     {
+      "name": "catalogue_section_zh",
+      "type": "string",
+      "description": "Original section heading printed in the catalogue (Chinese)"
+     },
+     {
+      "name": "catalogue_printed_page",
+      "type": "string",
+      "description": "Page number printed in the catalogue"
+     },
+     {
+      "name": "caption_zh",
+      "type": "string",
+      "description": "Original Chinese caption printed under the item (primarily steel comb tooth counts and lengths)"
+     },
+     {
+      "name": "teeth",
+      "type": "string",
+      "description": "Printed tooth count (steel combs where specified)"
+     },
+     {
+      "name": "tooth_length_mm",
+      "type": "string",
+      "description": "Printed pin / tooth length in millimetres (steel combs where specified)"
+     },
+     {
+      "name": "picture_description_en",
+      "type": "string",
+      "description": "Factual visual description of the item as photographed in the catalogue"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "Canonical product anchor URL on mihepet.com"
+     },
+     {
+      "name": "hs_code",
+      "type": "string",
+      "description": "Published 6-digit HS code (conditional; empty where withheld / to be confirmed on declaration)"
+     },
+     {
+      "name": "cn_tariff_code",
+      "type": "string",
+      "description": "Published 8-digit China tariff code, cn-2026 edition (conditional; empty where withheld)"
+     },
+     {
+      "name": "hs_condition",
+      "type": "string",
+      "description": "Required condition accompanying any listed HS code (never separated from the code)"
+     }
+    ]
+   }
+  },
+  {
+   "name": "catalogue-json",
+   "path": "duoqu-pet-grooming-catalogue.json",
+   "format": "json",
+   "mediatype": "application/json"
+  }
+ ]
+}
