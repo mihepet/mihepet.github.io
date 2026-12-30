@@ -1,6 +1,6 @@
 {
  "dataset": "duoqu-pet-grooming-catalogue",
- "version": "b41b50410a15",
+ "version": "fd593afec73a",
  "columns": [
   "item_no",
   "category_slug",
@@ -1173,7 +1173,7 @@
    "url": "https://mihepet.com/products/recommended-items/#d80143-a",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80143-B",
@@ -1190,7 +1190,7 @@
    "url": "https://mihepet.com/products/recommended-items/#d80143-b",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80143-C",
@@ -1207,7 +1207,7 @@
    "url": "https://mihepet.com/products/recommended-items/#d80143-c",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80143-D",
@@ -1224,7 +1224,7 @@
    "url": "https://mihepet.com/products/recommended-items/#d80143-d",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80144-A",
@@ -1258,7 +1258,7 @@
    "url": "https://mihepet.com/products/recommended-items/#d80144-b",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80144-C",
@@ -1275,7 +1275,7 @@
    "url": "https://mihepet.com/products/recommended-items/#d80144-c",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80144-D",
@@ -1292,7 +1292,7 @@
    "url": "https://mihepet.com/products/recommended-items/#d80144-d",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80145",
@@ -1564,7 +1564,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80200",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80201",
@@ -1581,7 +1581,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80201",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80202",
@@ -1598,7 +1598,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80202",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80203",
@@ -1615,7 +1615,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80203",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80204",
@@ -1632,7 +1632,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80204",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80205",
@@ -1649,7 +1649,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80205",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80206",
@@ -1666,7 +1666,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80206",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80207",
@@ -1683,7 +1683,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80207",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80208",
@@ -1700,7 +1700,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80208",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80209",
@@ -1904,7 +1904,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80220",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80221",
@@ -1921,7 +1921,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80221",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80222",
@@ -2023,7 +2023,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80227",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80228",
@@ -2040,7 +2040,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80228",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80229",
@@ -2057,7 +2057,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80229",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80230",
@@ -2159,7 +2159,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80235",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80236",
@@ -2176,7 +2176,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80236",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80237",
@@ -2193,7 +2193,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80237",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80238",
@@ -2210,7 +2210,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80238",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80239",
@@ -2227,7 +2227,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80239",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80240",
@@ -2244,7 +2244,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80240",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80241",
@@ -2261,7 +2261,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80241",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80242",
@@ -2278,7 +2278,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80242",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80243",
@@ -2295,7 +2295,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80243",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80244",
@@ -2312,7 +2312,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80244",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80245",
@@ -2329,7 +2329,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80245",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80246",
@@ -2346,7 +2346,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80246",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80247",
@@ -2363,7 +2363,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80247",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80248",
@@ -2380,7 +2380,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80248",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80249",
@@ -2397,7 +2397,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80249",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80250",
@@ -2414,7 +2414,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80250",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80251",
@@ -2431,7 +2431,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80251",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80252",
@@ -2465,7 +2465,7 @@
    "url": "https://mihepet.com/products/bamboo-wood-pet-grooming-tools/#d80253",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80254",
@@ -2856,7 +2856,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80401",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80402",
@@ -2873,7 +2873,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80402",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80403",
@@ -2890,7 +2890,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80403",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80404",
@@ -2907,7 +2907,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80404",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80405",
@@ -2924,7 +2924,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80405",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80406",
@@ -2941,7 +2941,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80406",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80407",
@@ -3060,7 +3060,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80413",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80421",
@@ -3077,7 +3077,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80421",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80422",
@@ -3094,7 +3094,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80422",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80423",
@@ -3111,7 +3111,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80423",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80424",
@@ -3264,7 +3264,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80432",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80433",
@@ -3281,7 +3281,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80433",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80434",
@@ -3298,7 +3298,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80434",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80435",
@@ -3315,7 +3315,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80435",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80436",
@@ -3366,7 +3366,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80438",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80439",
@@ -3383,7 +3383,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80439",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80440",
@@ -3400,7 +3400,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80440",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80441",
@@ -3485,7 +3485,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80445",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80446",
@@ -3502,7 +3502,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80446",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80447",
@@ -3519,7 +3519,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80447",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80448",
@@ -3536,7 +3536,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80448",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80449",
@@ -3587,7 +3587,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80451",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80452",
@@ -3604,7 +3604,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80452",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80453",
@@ -3621,7 +3621,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80453",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80454",
@@ -3638,7 +3638,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80454",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80455",
@@ -3655,7 +3655,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80455",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80456",
@@ -3672,7 +3672,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80456",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80457",
@@ -3689,7 +3689,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80457",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80458",
@@ -3706,7 +3706,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80458",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80459",
@@ -3723,7 +3723,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80459",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80460",
@@ -3740,7 +3740,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80460",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80461",
@@ -3757,7 +3757,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80461",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80462",
@@ -3774,7 +3774,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80462",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80463",
@@ -3791,7 +3791,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80463",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80464",
@@ -3808,7 +3808,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80464",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80465",
@@ -3825,7 +3825,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80465",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80465A",
@@ -3842,7 +3842,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80465a",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D8045B",
@@ -3876,7 +3876,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80466",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80466A",
@@ -3893,7 +3893,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80466a",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80467",
@@ -4097,7 +4097,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80474",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80474A",
@@ -4114,7 +4114,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80474a",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80475",
@@ -4573,7 +4573,7 @@
    "url": "https://mihepet.com/products/plastic-pet-combs-brushes/#d80494",
    "hs_code": "9615.11",
    "cn_tariff_code": "9615.1100",
-   "hs_condition": "teeth and body of plastic in one piece, as listed in the catalogue section printed Plastic Pet Combs & Brushes"
+   "hs_condition": "teeth and comb body moulded in plastics as a monolithic piece with no metal teeth, as listed in the catalogue section printed Plastic Pet Combs & Brushes"
   },
   {
    "item_no": "D80500",
@@ -4590,7 +4590,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80500",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80501",
@@ -4607,7 +4607,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80501",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80502",
@@ -4624,7 +4624,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80502",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80503",
@@ -4641,7 +4641,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80503",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80504",
@@ -4658,7 +4658,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80504",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80505",
@@ -4675,7 +4675,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80505",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80506",
@@ -4692,7 +4692,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80506",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80507",
@@ -4709,7 +4709,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80507",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80508",
@@ -4760,7 +4760,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80510",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80511",
@@ -4794,7 +4794,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80512",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80513",
@@ -4828,7 +4828,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80514",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80515",
@@ -4845,7 +4845,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80515",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80516",
@@ -4896,7 +4896,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80518",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80519",
@@ -4913,7 +4913,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80519",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80520",
@@ -4947,7 +4947,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80521",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80522",
@@ -4964,7 +4964,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80522",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80523",
@@ -4981,7 +4981,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80523",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80524",
@@ -4998,7 +4998,7 @@
    "url": "https://mihepet.com/products/equestrian-grooming-brushes/#d80524",
    "hs_code": "9603.90",
    "cn_tariff_code": "9603.9090",
-   "hs_condition": "pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush"
+   "hs_condition": "pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set"
   },
   {
    "item_no": "D80600",
@@ -5508,7 +5508,7 @@
    "url": "https://mihepet.com/products/steel-pet-combs/#d80704",
    "hs_code": "9615.19",
    "cn_tariff_code": "9615.1900",
-   "hs_condition": "teeth and spine of steel, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb), with no plastic or rubber part"
+   "hs_condition": "teeth and rigid spine both of steel with no plastic or rubber parts, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb)"
   },
   {
    "item_no": "D80705",
@@ -5525,7 +5525,7 @@
    "url": "https://mihepet.com/products/steel-pet-combs/#d80705",
    "hs_code": "9615.19",
    "cn_tariff_code": "9615.1900",
-   "hs_condition": "teeth and spine of steel, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb), with no plastic or rubber part"
+   "hs_condition": "teeth and rigid spine both of steel with no plastic or rubber parts, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb)"
   },
   {
    "item_no": "D80706",
@@ -5763,7 +5763,7 @@
    "url": "https://mihepet.com/products/steel-pet-combs/#d80719",
    "hs_code": "9615.19",
    "cn_tariff_code": "9615.1900",
-   "hs_condition": "teeth and spine of steel, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb), with no plastic or rubber part"
+   "hs_condition": "teeth and rigid spine both of steel with no plastic or rubber parts, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb)"
   },
   {
    "item_no": "D80720",
@@ -5780,7 +5780,7 @@
    "url": "https://mihepet.com/products/steel-pet-combs/#d80720",
    "hs_code": "9615.19",
    "cn_tariff_code": "9615.1900",
-   "hs_condition": "teeth and spine of steel, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb), with no plastic or rubber part"
+   "hs_condition": "teeth and rigid spine both of steel with no plastic or rubber parts, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb)"
   },
   {
    "item_no": "D80721",
@@ -5797,7 +5797,7 @@
    "url": "https://mihepet.com/products/steel-pet-combs/#d80721",
    "hs_code": "9615.19",
    "cn_tariff_code": "9615.1900",
-   "hs_condition": "teeth and spine of steel, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb), with no plastic or rubber part"
+   "hs_condition": "teeth and rigid spine both of steel with no plastic or rubber parts, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb)"
   },
   {
    "item_no": "D80722",
@@ -5814,7 +5814,7 @@
    "url": "https://mihepet.com/products/steel-pet-combs/#d80722",
    "hs_code": "9615.19",
    "cn_tariff_code": "9615.1900",
-   "hs_condition": "teeth and spine of steel, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb), with no plastic or rubber part"
+   "hs_condition": "teeth and rigid spine both of steel with no plastic or rubber parts, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb)"
   },
   {
    "item_no": "D80723",

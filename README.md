@@ -5,7 +5,7 @@
 - **Publisher:** Yangzhou Duoqu Pet Products Co., Ltd. (扬州哆趣宠物用品有限公司), brand DUOQU (哆趣) — dataset page [mihepet.com/data/](https://mihepet.com/data/), website [mihepet.com](https://mihepet.com/), about [mihepet.com/about/](https://mihepet.com/about/).
 - **Registered:** 2022-01-05 · **Location:** No. 368, Hongqiao Tongda South Road, Touqiao Town, Guangling District, Yangzhou City, Jiangsu Province, China, postcode 225108 (江苏省扬州市广陵区头桥镇红桥通达南路368号)
 - **Languages on website:** English (`/`), 中文 (`/zh/`), Deutsch (`/de/`), Español (`/es/`), 日本語 (`/ja/`)
-- **Dataset version:** `b41b50410a15` (first 12 hex of SHA-256 of `duoqu-pet-grooming-catalogue.csv`; changes only when the CSV bytes change)
+- **Dataset version:** `fd593afec73a` (first 12 hex of SHA-256 of `duoqu-pet-grooming-catalogue.csv`; changes only when the CSV bytes change)
 - **Licence: not declared by the publisher (未声明许可). For reuse beyond reference and citation, contact Yangzhou Duoqu Pet Products Co., Ltd.**
 - **Browse online (GitHub Pages):** [https://mihepet.github.io/](https://mihepet.github.io/) — overview, [categories](https://mihepet.github.io/categories/), [HS codes](https://mihepet.github.io/hs-codes/), [social audit record](https://mihepet.github.io/compliance/), and 12 category pages.
 
@@ -36,9 +36,9 @@ Only rules explicitly published with their applicable conditions appear in the d
 
 | HS 6-Digit | China 8-Digit (cn-2026) | Dataset Rows | Applicable Condition |
 |---|---|---:|---|
-| `9603.90` | `9603.9090` | 98 | pins or bristles set in the brush head; hand-operated: the catalogue lists it outside its section printed Electronic and Electrical Products; applies when shipped as a single piece; the catalogue shows a single brush |
-| `9615.11` | `9615.1100` | 1 | teeth and body of plastic in one piece, as listed in the catalogue section printed Plastic Pet Combs & Brushes |
-| `9615.19` | `9615.1900` | 6 | teeth and spine of steel, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb), with no plastic or rubber part |
+| `9603.90` | `9603.9090` | 98 | pins or bristles mounted in the brush head (excluding moulded rubber or silicone nubs without bristles); hand-operated and listed outside the catalogue section printed Electronic and Electrical Products; shipped as an individual single brush rather than a multi-piece set |
+| `9615.11` | `9615.1100` | 1 | teeth and comb body moulded in plastics as a monolithic piece with no metal teeth, as listed in the catalogue section printed Plastic Pet Combs & Brushes |
+| `9615.19` | `9615.1900` | 6 | teeth and rigid spine both of steel with no plastic or rubber parts, as listed in the catalogue section printed Dematting Comb (Chinese heading 钢梳, steel comb) |
 
 Full conditional HS reference: [mihepet.com/guides/hs-codes-pet-grooming-tools/](https://mihepet.com/guides/hs-codes-pet-grooming-tools/).
 
